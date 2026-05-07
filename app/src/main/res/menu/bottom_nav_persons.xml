@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/bottom_all"
+        android:icon="@drawable/baseline_home_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/bottom_male"
+        android:icon="@drawable/baseline_male_24"
+        android:title="Male" />
+
+    <item
+        android:id="@+id/bottom_female"
+        android:icon="@drawable/baseline_female_24"
+        android:title="Female" />
+
+</menu>

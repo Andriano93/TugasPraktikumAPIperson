@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">My Aplikasi</string>
+
+    <!-- Menu -->
+    <string name="menu_persons">Data Penduduk</string>
+    <string name="menu_profile_developer">Profil Developer</string>
+    <string name="menu_about">Tentang Aplikasi</string>
+
+    <!-- Bottom Navigation -->
+    <string name="bottom_all">Semua</string>
+    <string name="bottom_male">Pria</string>
+    <string name="bottom_female">Wanita</string>
+
+    <!-- Common -->
+    <string name="retry">Muat Ulang</string>
+    <string name="ok">OK</string>
+
+    <!-- Empty -->
+    <string name="empty_data">Data tidak ditemukan</string>
+    <string name="empty_favorites">Belum ada data favorit</string>
+
+    <!-- Profile -->
+    <string name="profile_image">Foto Profil</string>
+
+    <!-- Detail -->
+    <string name="title_person_detail">Detail Penduduk</string>
+
+    <string name="label_personal_info">Informasi Pribadi</string>
+    <string name="label_contact">Kontak</string>
+    <string name="label_address">Alamat</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Telepon</string>
+    <string name="label_gender">Jenis Kelamin</string>
+    <string name="label_birthday">Tanggal Lahir</string>
+    <string name="label_website">Website</string>
+    <string name="label_street">Jalan</string>
+    <string name="label_building">Nomor Rumah</string>
+    <string name="label_city">Kota</string>
+    <string name="label_country">Negara</string>
+
+    <!-- Developer -->
+    <string name="dev_name">Andriano</string>
+    <string name="dev_role">Android Developer</string>
+
+    <string name="dev_about_text">
+        Saya adalah mahasiswa yang sedang mempelajari pengembangan aplikasi Android menggunakan Kotlin dan Material Design. Aplikasi ini dibuat untuk memenuhi tugas praktikum mobile programming dengan konsep modern Android Development.
+    </string>
+
+    <string name="dev_email">andri@gmail.com</string>
+    <string name="dev_phone">+62 81234567890</string>
+    <string name="dev_website">https://github.com/Andriano93</string>
+
+    <string name="dev_skill_ui">Material Design 3 • ViewBinding</string>
+    <string name="dev_skill_kotlin">Kotlin Development</string>
+    <string name="dev_skill_api">REST API Integration</string>
+    <string name="dev_skill_network">Networking</string>
+    <string name="dev_skill_android">Android Development</string>
+
+    <!-- About -->
+    <string name="title_about">Tentang Aplikasi</string>
+
+    <string name="about_app_version">Versi 2.0.0</string>
+
+    <string name="about_description">
+        My Aplikasi adalah aplikasi sederhana untuk menampilkan data penduduk.
+    </string>
+
+    <string name="about_features_title">Fitur Aplikasi</string>
+
+    <string name="about_feature_1">• Menampilkan data penduduk dari API</string>
+    <string name="about_feature_2">• Pencarian data penduduk realtime</string>
+    <string name="about_feature_3">• Filter berdasarkan gender</string>
+    <string name="about_feature_4">• Material Design 3</string>
+    <string name="about_feature_5">• Splash screen modern</string>
+    <string name="about_feature_6">• Sidebar navigation</string>
+    <string name="about_feature_7">• Profil developer</string>
+    <string name="about_feature_8">• Retrofit API</string>
+
+    <string name="about_data_source">Sumber Data</string>
+    <string name="about_data_source_value">https://fakerapi.it</string>
+
+    <string name="about_built_with">Dibuat Dengan</string>
+    <string name="about_built_with_value">
+        Kotlin • Retrofit • Glide • MVVM
+    </string>
+
+    <!-- Settings -->
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_notification">Notifikasi</string>
+    <string name="settings_quantity">Jumlah Data</string>
+
+    <!-- Statistics -->
+    <string name="stats_top_city">Kota Terbanyak</string>
+
+    <!-- Navigation Header -->
+    <string name="nav_header_title">My Aplikasi</string>
+    <string name="nav_header_subtitle">Android Mobile Project</string>
+
+    <!-- Actions -->
+    <string name="action_save_favorite">Simpan Favorit</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_call">Hubungi</string>
+
+    <!-- Search -->
+    <string name="hint_search">Cari data penduduk...</string>
+
+    <!-- Quantity -->
+    <string name="qty_10">10 Data</string>
+    <string name="qty_20">20 Data</string>
+    <string name="qty_50">50 Data</string>
+    <string name="qty_100">100 Data</string>
+    <!-- Statistics -->
+    <string name="stats_year_oldest">Umur Tertua</string>
+    <string name="stats_year_youngest">Umur Termuda</string>
+    <!-- Settings -->
+    <string name="settings_app">Pengaturan Aplikasi</string>
+    <string name="settings_default_theme">Tema Default</string>
+
+    <!-- Actions -->
+    <string name="action_open_maps">Buka Maps</string>
+    <string name="settings_dark_title">Mode Gelap</string>
+
+    <!-- Missing Strings -->
+
+    <string name="action_open_map">Buka Maps</string>
+
+    <string name="settings_dark_mode">Mode Gelap</string>
+
+    <string name="settings_dark_mode_desc">
+    Aktifkan tema gelap aplikasi
+</string>
+
+    <string name="settings_default_gender">
+    Gender Default
+</string>
+
+    <string name="settings_apply">
+    Terapkan Pengaturan
+</string>
+
+    <string name="stats_year_distribution">
+    Distribusi Umur
+</string>
+    <string name="favorite_saved">
+    Berhasil ditambahkan ke favorit
+</string>
+
+    <string name="favorite_removed">
+    Berhasil dihapus dari favorit
+</string>
+    <string name="label_zipcode">
+    Kode Pos
+</string>
+    <string name="label_coordinates">
+    Koordinat
+</string>
+    <string name="share_subject">
+    Bagikan Data Penduduk
+</string>
+    <string name="navigation_drawer_open">
+    Buka menu navigasi
+</string>
+
+    <string name="navigation_drawer_close">
+    Tutup menu navigasi
+</string>
+    <string name="error_load">
+    Gagal memuat data: %1$s
+</string>
+    <string name="tab_about">Tentang</string>
+    <string name="tab_skills">Skill</string>
+    <string name="tab_contact">Kontak</string>
+    <string name="settings_applied">
+    Pengaturan berhasil diterapkan
+</string>
+
+    <string name="stats_average_age">
+    Rata-rata Umur
+</string>
+    <string name="stats_total">Total Penduduk</string>
+    <string name="stats_male">Total Pria</string>
+    <string name="stats_female">Total Wanita</string>
+    <string name="stats_avg_age">
+    Rata-rata Umur
+</string>
+</resources>
